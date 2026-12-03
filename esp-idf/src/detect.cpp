@@ -9,7 +9,7 @@
  *
  * Two callers, one body:
  *
- *   * spangap-core, at the top of spangapInit(), before any bus is claimed. A
+ *   * spangap-core, via spangapConfirmBoard(), before the first onStart(). A
  *     board straddle is staged because the image was built for that board, so a
  *     NULL here means the image is on the wrong hardware and the platform halts
  *     rather than driving someone else's pins for the rest of the boot.

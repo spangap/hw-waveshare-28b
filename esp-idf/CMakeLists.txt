@@ -14,7 +14,7 @@ idf_component_register(
     SRCS
         "src/waveshare28b.cpp"
         # This board's one self-assertion (detect_hw), called by
-        # spangapInit() before any bus is claimed.
+        # spangapConfirmBoard() from serviceRunStart(), before the first onStart().
         "src/detect.cpp"
         # The generated services trampoline rides this list, and so would any
         # conditional/<straddle>/ board code — this board has none of the
